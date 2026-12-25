@@ -1,6 +1,6 @@
 # Plugin Docs Sync
 
-Synchronize documentation to the Claude Code plugin.
+Synchronize documentation to the Claude Code and OpenCode plugins.
 
 ## When to Run
 

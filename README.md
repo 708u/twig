@@ -219,6 +219,36 @@ worktree operations:
 - "Clean up merged worktrees"
 - "I want to work on the API and frontend in parallel"
 
+## OpenCode Plugin
+
+An [OpenCode](https://opencode.ai) plugin is available for AI-assisted
+worktree management. It registers the `twig-operator` subagent, the
+`twig-guide` skill, and a twig-backed worktree strategy for OpenCode's
+native worktree support.
+
+**Requires `twig` installed in PATH.**
+
+### Plugin Installation
+
+```bash
+opencode plugin add 'github:708u/twig#main::path:external/opencode/plugins/twig'
+```
+
+Or load a local checkout in `opencode.json(c)`:
+
+```jsonc
+{
+  "plugins": ["./path/to/twig/external/opencode/plugins/twig"]
+}
+```
+
+### Usage Examples
+
+- "Create a new worktree for feat/user-auth"
+- "Move my current changes to a new branch"
+- "Clean up merged worktrees"
+- "I want to work on the API and frontend in parallel"
+
 ## License
 
 [MIT](LICENSE)

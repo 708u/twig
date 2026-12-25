@@ -1,0 +1,19 @@
+{
+  "name": "opencode-twig",
+  "version": "0.16.0",
+  "description": "OpenCode plugin for twig - simplifies git worktree workflows",
+  "author": "708u",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "test": "node --test index.test.ts"
+  },
+  "exports": {
+    ".": "./index.ts"
+  },
+  "files": [
+    "index.ts",
+    "skills"
+  ],
+  "keywords": ["git", "worktree", "branch", "cli", "twig", "opencode", "plugin"]
+}
