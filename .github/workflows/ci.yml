@@ -108,8 +108,8 @@ jobs:
 
       - name: Check plugin docs are up to date
         run: |
-          git diff external/claude-code/plugins/
-          if ! git diff --quiet external/claude-code/plugins/; then
+          git diff external/claude-code/plugins/ external/opencode/plugins/
+          if ! git diff --quiet external/claude-code/plugins/ external/opencode/plugins/; then
             echo "::error::Plugin docs are out of sync. Run 'make sync-plugin-docs' and commit."
             exit 1
           fi
